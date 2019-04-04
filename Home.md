@@ -68,20 +68,21 @@ BlackBox для Windows использует параметры командно
 
 
 # Перечень нерешенных проблем
-* Ошибки в HostCFrames
-* Недоработки в HostCFrames
-   * поля ввода с левым выравниванием, многострочные
-   * списки
-   * ...
+
+* Недоработки в HostCFrames (убрать все зависимости от Gtk2)
+   * поля ввода с правым выравниванием, многострочные поля ввода
+   * списки (ComboBox, ListBox, SelectionBox)
+   * TreeFrame, UpDownField
 * HostTabFrames: ObxTabView зависает
 * HostMenus.ReadCommandLine
 * HostPrinters, диалог настройки печати в HostDialog
-* HostBitmaps, HostPictures?
+* HostBitmaps, HostPictures? (сделать поддержку PNG, SVG? )
 * DevProfiler
+* обработка трапов не всегда корректна
 * Kernel: обработка stack overflow
    * OpenBSD: ждать, пока заработает /usr/src/regress/sys/kern/stackjmp
    * Linux: как защитить нижнюю границу стека от перезаписи при переполнении?
-* StdTables <- HostPorts: интерфейс HostPorts должен совпадать с BlackBox 1.6
+* StdTables <- HostPorts: интерфейс HostPorts должен совпадать c Windows версией
 * StdTabViews <-
 * StdMenuTool <- HostMenus
 
